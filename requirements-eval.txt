@@ -1,0 +1,6 @@
+# Extra packages for building the big corpus and running the relevance eval.
+# Install on top of requirements.txt:
+#   pip install -r requirements.txt -r requirements-eval.txt
+datasets
+scikit-learn
+beir

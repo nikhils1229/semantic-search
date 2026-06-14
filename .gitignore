@@ -1,0 +1,7 @@
+__pycache__/
+src_python/__pycache__/
+data/__pycache__/
+build_cpp/
+index/corpus.faiss
+index/corpus_texts.parquet
+beir_datasets/

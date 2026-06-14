@@ -1,0 +1,11 @@
+venv/
+build/
+build_cpp/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+beir_datasets/
+metrics.json
+# Keep the index/ folder so the prebuilt corpus can be served.

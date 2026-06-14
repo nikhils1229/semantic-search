@@ -1,0 +1,3 @@
+The big FAISS index (corpus.faiss) and corpus_texts.parquet land here after you
+run build_corpus.py. Until then this folder stays empty and the API falls back
+to the small demo data.

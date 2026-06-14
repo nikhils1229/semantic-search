@@ -1,0 +1,9 @@
+{
+  "corpus_size": 500000,
+  "embedding_dim": 384,
+  "dataset": "wikimedia/wikipedia:20231101.en",
+  "encode_seconds": 350.7,
+  "index_build_seconds": 0.58,
+  "avg_search_latency_ms": 30.1,
+  "embedding_model": "all-MiniLM-L6-v2"
+}
